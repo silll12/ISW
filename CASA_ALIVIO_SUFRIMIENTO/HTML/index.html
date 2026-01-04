@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Alivio de Sufrimiento</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="icon" href="../IMAGENES/LogoChido.png">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="../IMAGENES/LogoChido.jpg" alt="Logo" width="55" class="me-2">
+                <span class="fw-bold texto-profundo">Casa Alivio del Sufrimiento</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item mx-2">
+                        <a class="nav-link nav-enlace-especial" href="#" data-bs-toggle="modal" data-bs-target="#modalLogin">Administrador</a>
+                    </li>
+                    <li class="nav-item mx-2">
+                        <a class="nav-link nav-enlace-especial" href="#" data-bs-toggle="modal" data-bs-target="#modalLogin">Personal</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="seccion-hero py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold titulo-color-logo">Hospital de Alta Especialidad</h1>
+                    <p class="lead text-muted my-4">
+                        Bienvenido al portal de Casa Alivio del Sufrimiento. Este portal está diseñado exclusivamente para administradores y trabajadores del mismo.
+                    </p>
+                    
+                    <div class="servicios-contenedor mt-4">
+                        <h5 class="fw-bold texto-profundo mb-4"><i class="bi bi-check2-circle me-2"></i>Prestando servicios en:</h5>
+                        <div class="row g-4 text-center mb-4">
+                            <div class="col-4">
+                                <div class="servicio-item">
+                                    <i class="bi bi-activity h3 texto-azul-logo"></i>
+                                    <p class="small fw-semibold mt-1">Terapia Intensiva</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="servicio-item">
+                                    <i class="bi bi-scissors h3 texto-azul-logo"></i>
+                                    <p class="small fw-semibold mt-1">Cirugía</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="servicio-item">
+                                    <i class="bi bi-hospital h3 texto-azul-logo"></i>
+                                    <p class="small fw-semibold mt-1">Hospitalización</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row g-4 text-center">
+                            <div class="col-4">
+                                <div class="servicio-item">
+                                    <i class="bi bi-person-badge h3 texto-azul-logo"></i>
+                                    <p class="small fw-semibold mt-1">Consulta Alta Especialidad</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="servicio-item">
+                                    <i class="bi bi-droplet-fill h3 texto-azul-logo"></i>
+                                    <p class="small fw-semibold mt-1">Análisis y Donación</p>
+                                </div>
+                            </div>
+                            <div class="col-4">
+                                <div class="servicio-item">
+                                    <i class="bi bi-emoji-smile h3 texto-azul-logo"></i>
+                                    <p class="small fw-semibold mt-1">Hospitalización Pediatría</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 position-relative text-center mt-5 mt-lg-0">
+                    <div class="fondo-decorativo-blob"></div>
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=2053&auto=format&fit=crop" alt="Hospital Aesthetic" class="img-fluid imagen-hospital-aesthetic shadow-lg">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="modal fade" id="modalLogin" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg" style="border-radius: 20px;">
+                <div class="modal-body p-5 text-center">
+                    <i class="bi bi-shield-lock texto-azul-logo" style="font-size: 4rem;"></i>
+                    <h3 class="fw-bold texto-profundo mt-3 mb-4">Acceso al Portal</h3>
+                    
+                    <form action="../PHP/login_proceso.php" method="POST">
+                        <div class="form-floating mb-3 text-start">
+                            <input type="text" name="usuario" class="form-control rounded-pill px-4" id="user" placeholder="Usuario" required>
+                            <label for="user" class="ms-3">Nombre de Usuario</label>
+                        </div>
+                        <div class="form-floating mb-4 text-start">
+                            <input type="password" name="password" class="form-control rounded-pill px-4" id="pass" placeholder="Password" required>
+                            <label for="pass" class="ms-3">Contraseña</label>
+                        </div>
+                        <button type="submit" class="btn btn-azul-redondeado w-100 py-3 fw-bold shadow">INGRESAR</button>
+                    </form>
+                    <p class="mt-3 small text-muted">Use las credenciales proporcionadas por la administración.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer-casa-alivio py-5 mt-5">
+        <div class="container text-center text-md-start">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <h4 class="fw-bold mb-0">Casa Alivio del Sufrimiento</h4>
+                    <p class="mb-0 opacity-75">Innovación y calidez en el servicio médico.</p>
+                </div>
+                <div class="col-md-6 text-md-end mt-4 mt-md-0">
+                    <p class="mb-1 fw-bold"><i class="bi bi-geo-alt-fill me-2"></i>Dirección:</p>
+                    <p class="mb-0 opacity-75">Avenida de la Esperanza #123, Colonia Salud, CP 05400</p>
+                </div>
+            </div>
+            <hr class="my-4 border-light opacity-25">
+            <p class="text-center small mb-0 opacity-50">&copy; 2026 Casa Alivio del Sufrimiento. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+/* Colores del Logo */
+:root {
+    --azul-profundo: #15324d;
+    --azul-medio: #4b8fa6;
+    --azul-claro: #a6ced9;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--azul-profundo);
+    background-color: #ffffff;
+}
+
+.texto-profundo { color: var(--azul-profundo); }
+.texto-azul-logo { color: var(--azul-medio); }
+
+/* Menú Navegación */
+.nav-enlace-especial {
+    color: var(--azul-profundo) !important;
+    font-weight: 600;
+    transition: 0.3s;
+    border-radius: 8px;
+    padding: 8px 15px !important;
+    cursor: pointer;
+}
+
+.nav-enlace-especial:hover {
+    background-color: var(--azul-claro);
+    color: white !important;
+}
+
+/* Botón Login */
+.btn-azul-redondeado {
+    background-color: var(--azul-profundo);
+    color: white;
+    border-radius: 50px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-azul-redondeado:hover {
+    background-color: var(--azul-medio);
+}
+
+/* Imagen y Blobs */
+.imagen-hospital-aesthetic {
+    border-radius: 30px;
+    max-width: 90%;
+    z-index: 2;
+    position: relative;
+    border: 5px solid white;
+}
+
+.fondo-decorativo-blob {
+    position: absolute;
+    width: 110%;
+    height: 110%;
+    background-color: var(--azul-claro);
+    border-radius: 40% 60% 70% 30% / 40% 40% 60% 50%;
+    top: -5%;
+    left: -5%;
+    z-index: 1;
+    opacity: 0.2;
+}
+
+.servicio-item {
+    transition: transform 0.3s ease;
+}
+
+.servicio-item:hover {
+    transform: translateY(-5px);
+}
+
+/* Pie de Página */
+.footer-casa-alivio {
+    background-color: var(--azul-profundo);
+    color: white;
+}
